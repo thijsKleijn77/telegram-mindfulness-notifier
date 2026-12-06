@@ -11,9 +11,9 @@
     },
     {
       "at": "2026-12-06T13:48:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-06T18:04:34+01:00",
+      "question": "Are you holding tension anywhere? Can you soften it?"
     },
     {
       "at": "2026-12-06T15:30:00+01:00",

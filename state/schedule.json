@@ -5,9 +5,9 @@
   "sends": [
     {
       "at": "2026-12-08T08:24:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-08T17:33:15+01:00",
+      "question": "Is what you have been doing today aligned with what you care about?"
     },
     {
       "at": "2026-12-08T11:30:00+01:00",

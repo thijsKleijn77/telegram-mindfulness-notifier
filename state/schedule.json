@@ -5,9 +5,9 @@
   "sends": [
     {
       "at": "2026-12-21T08:35:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-21T17:00:16+01:00",
+      "question": "What are you grateful for right now?"
     },
     {
       "at": "2026-12-21T13:16:00+01:00",

@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Europe/Amsterdam",
-  "generated_at": "2026-12-20T02:26:25+01:00",
+  "generated_at": "2026-12-21T01:38:32+01:00",
   "sends": [
     {
-      "at": "2026-12-20T10:07:00+01:00",
-      "sent": true,
-      "sent_at": "2026-12-20T14:11:34+01:00",
-      "question": "Are you holding tension anywhere? Can you soften it?"
-    },
-    {
-      "at": "2026-12-20T12:06:00+01:00",
-      "sent": true,
-      "sent_at": "2026-12-20T18:50:48+01:00",
-      "question": "Who or what are you taking for granted right now?"
-    },
-    {
-      "at": "2026-12-20T16:12:00+01:00",
-      "sent": true,
-      "sent_at": "2026-12-20T22:22:48+01:00",
-      "question": "Is what you have been doing today aligned with what you care about?"
-    },
-    {
-      "at": "2026-12-20T20:55:00+01:00",
+      "at": "2026-12-21T08:35:00+01:00",
       "sent": false,
       "sent_at": null,
       "question": null
     },
     {
-      "at": "2026-12-20T21:49:00+01:00",
+      "at": "2026-12-21T13:16:00+01:00",
+      "sent": false,
+      "sent_at": null,
+      "question": null
+    },
+    {
+      "at": "2026-12-21T15:35:00+01:00",
+      "sent": false,
+      "sent_at": null,
+      "question": null
+    },
+    {
+      "at": "2026-12-21T21:12:00+01:00",
+      "sent": false,
+      "sent_at": null,
+      "question": null
+    },
+    {
+      "at": "2026-12-21T22:08:00+01:00",
       "sent": false,
       "sent_at": null,
       "question": null

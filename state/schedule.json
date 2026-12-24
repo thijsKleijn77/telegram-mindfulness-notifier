@@ -5,9 +5,9 @@
   "sends": [
     {
       "at": "2026-12-24T07:46:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-24T10:31:29+01:00",
+      "question": "What are you feeling in your body at this moment?"
     },
     {
       "at": "2026-12-24T12:17:00+01:00",

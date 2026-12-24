@@ -17,9 +17,9 @@
     },
     {
       "at": "2026-12-24T17:39:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-24T22:54:42+01:00",
+      "question": "Take a break for a few minutes and meditate."
     },
     {
       "at": "2026-12-24T21:07:00+01:00",

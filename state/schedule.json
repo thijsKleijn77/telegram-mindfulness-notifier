@@ -17,9 +17,9 @@
     },
     {
       "at": "2026-12-26T15:27:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-26T20:29:27+01:00",
+      "question": "What's one thing that's going well today?"
     },
     {
       "at": "2026-12-26T17:22:00+01:00",

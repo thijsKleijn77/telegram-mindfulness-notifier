@@ -17,9 +17,9 @@
     },
     {
       "at": "2026-12-27T14:10:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-27T21:57:48+01:00",
+      "question": "Is what you have been doing today aligned with what you care about?"
     },
     {
       "at": "2026-12-27T16:23:00+01:00",

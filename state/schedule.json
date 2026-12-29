@@ -5,9 +5,9 @@
   "sends": [
     {
       "at": "2026-12-29T09:03:00+01:00",
-      "sent": false,
-      "sent_at": null,
-      "question": null
+      "sent": true,
+      "sent_at": "2026-12-29T10:45:52+01:00",
+      "question": "Take a break for a few minutes and meditate."
     },
     {
       "at": "2026-12-29T11:47:00+01:00",
